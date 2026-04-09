@@ -1,7 +1,6 @@
 const app = require('./src/app.js')
 const http = require('http')
 const connectDB = require('./src/db/db.js')
-require('dotenv').config()
 
 const server = http.createServer(app)
 
